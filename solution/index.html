@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>雨夜电车 · 程序化音乐可视化</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">雨</span>
+        <div>
+          <h1>像素雨林 · 30 秒程序化音乐可视化</h1>
+          <p class="subtitle">96 BPM · 12 小节 · 48 拍 · 960×540 · 30 fps（900 帧）· Web Audio 实时合成 + 240×135 像素画布 4× 放大渲染</p>
+        </div>
+      </div>
+      <span class="pill">合成乐谱 · 无采样素材</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="stage-card">
+      <div class="canvas-wrap">
+        <canvas id="stage" width="960" height="540" aria-label="像素雨林音乐可视化画布"></canvas>
+      </div>
+      <div class="hud" id="hud" role="group" aria-label="播放控制">
+        <button type="button" class="btn" id="btn-play" aria-pressed="false">▶ 播放</button>
+        <button type="button" class="btn ghost" id="btn-replay">↺ 重播</button>
+        <input type="range" id="scrub" min="0" max="30000" step="10" value="0" aria-label="时间轴（毫秒）">
+        <output class="timecode" id="timecode" for="scrub">0.000s</output>
+        <button type="button" class="btn chip" id="btn-mute" aria-pressed="false">🔇 静音</button>
+        <span class="layers" role="group" aria-label="图层">
+          <button type="button" class="btn chip layer" data-layer="rain" aria-pressed="true">雨丝</button>
+          <button type="button" class="btn chip layer" data-layer="spectrum" aria-pressed="true">频谱</button>
+          <button type="button" class="btn chip layer" data-layer="ripple" aria-pressed="true">涟漪</button>
+        </span>
+        <button type="button" class="btn ghost" id="btn-export">导出 WebM</button>
+        <span class="status" id="status" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>像素雨林 — 演示题参考实现。乐谱由固定种子程序生成，音频在浏览器内实时合成（Web Audio），画面为 240×135 像素画布整数 4× 放大，无任何采样、位图或第三方库。</p>
+  </footer>
+
+  <pre id="verify-out" hidden></pre>
+
+  <script src="data.js"></script>
+  <script src="visuals.js"></script>
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

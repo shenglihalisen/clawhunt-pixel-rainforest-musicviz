@@ -1,0 +1,270 @@
+{
+ "score": {
+  "events": 212,
+  "counts": {
+   "pad": 12,
+   "bass": 24,
+   "kick": 24,
+   "hat": 48,
+   "snare": 24,
+   "arp": 80
+  },
+  "beats": 48
+ },
+ "verify_mode": {
+  "frames": 900,
+  "fps": 30,
+  "durationMs": 30000,
+  "bpm": 96,
+  "beats": 48,
+  "corr": 0.9814,
+  "maxPeakOffsetMs": 25,
+  "aggHash": "979c6e92",
+  "lumMean": 0.3048,
+  "rmsMean": 0.421,
+  "lumMin": 0.2416,
+  "lumMax": 0.3644,
+  "aggHash_run2": "979c6e92"
+ },
+ "frames": {
+  "t0000": {
+   "similarity": 1.0,
+   "same_size": true
+  },
+  "t6000": {
+   "similarity": 1.0,
+   "same_size": true
+  },
+  "t15000": {
+   "similarity": 1.0,
+   "same_size": true
+  },
+  "t29000": {
+   "similarity": 1.0,
+   "same_size": true
+  }
+ },
+ "interactions": {
+  "play_pause": {
+   "t_after_0.6s": 616.6179999999999,
+   "paused": [
+    633.2179999999998,
+    633.2179999999998
+   ],
+   "ok": true
+  }
+ },
+ "screenshots": {
+  "shot_1440.png": {
+   "width": 1440,
+   "height": 900,
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "gray_stddev": 41.58,
+   "rendered": true
+  },
+  "shot_768.png": {
+   "width": 768,
+   "height": 1024,
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "gray_stddev": 41.23,
+   "rendered": true
+  },
+  "shot_390.png": {
+   "width": 390,
+   "height": 844,
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "gray_stddev": 41.7,
+   "rendered": true
+  }
+ },
+ "checks": [
+  {
+   "name": "layout: all 27 required paths exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "score: bpm 96 / bars 12 / beat 0.625 / bar 2.5 / duration 30.0",
+   "ok": true,
+   "detail": "{'title': '像素雨林', 'bpm': 96, 'bars': 12, 'beats_per_bar': 4, 'beat_sec': 0.625, 'bar_sec': 2.5, 'duration_sec': 30.0, 'seed': 20261228, 'progression': ['C', 'Am', 'F', 'G', 'C', 'Am', 'F', 'G', 'C', 'Am', 'F', 'G'], 'key': 'C major (pentatonic arps)', 'note': 'all pitches are fixed MIDI numbers; no randomness'}"
+  },
+  {
+   "name": "score: 48 beats at k*0.625 s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "score: event counts pad 12 / bass 24 / kick 24 / snare 24 / hat 48 / arp 80",
+   "ok": true,
+   "detail": "{'pad': 12, 'bass': 24, 'kick': 24, 'hat': 48, 'snare': 24, 'arp': 80}"
+  },
+  {
+   "name": "score: 212 events, all 0 <= t < 30 and end <= 30",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "score: progression has 12 chords (C Am F G x3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "score: pad events carry 3 MIDI notes each",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "score: arp notes all in 60..96",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data.js mirrors score.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "static: solution has zero http(s) references",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "verify mode produced a result",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verify: frames == 900, fps == 30",
+   "ok": true,
+   "detail": "{'frames': 900, 'fps': 30, 'durationMs': 30000, 'bpm': 96, 'beats': 48, 'corr': 0.9814, 'maxPeakOffsetMs': 25, 'aggHash': '979c6e92', 'lumMean': 0.3048, 'rmsMean': 0.421, 'lumMin': 0.2416, 'lumMax': 0.3644}"
+  },
+  {
+   "name": "verify: durationMs == 30000, bpm 96, beats 48",
+   "ok": true,
+   "detail": "{'frames': 900, 'fps': 30, 'durationMs': 30000, 'bpm': 96, 'beats': 48, 'corr': 0.9814, 'maxPeakOffsetMs': 25, 'aggHash': '979c6e92', 'lumMean': 0.3048, 'rmsMean': 0.421, 'lumMin': 0.2416, 'lumMax': 0.3644}"
+  },
+  {
+   "name": "verify: visual-energy vs audio-RMS correlation >= 0.85",
+   "ok": true,
+   "detail": "0.9814"
+  },
+  {
+   "name": "verify: every beat's energy peak within 33.34 ms of the beat grid",
+   "ok": true,
+   "detail": "25"
+  },
+  {
+   "name": "verify: aggHash is 8 hex chars",
+   "ok": true,
+   "detail": "979c6e92"
+  },
+  {
+   "name": "verify: mean luminance in a sane range (0.05..0.6)",
+   "ok": true,
+   "detail": "0.3048"
+  },
+  {
+   "name": "verify: second pass aggHash identical (deterministic)",
+   "ok": true,
+   "detail": "('979c6e92', '979c6e92')"
+  },
+  {
+   "name": "audio proxy: MVVIS.audioRms(t) equals independent Python replica at 6 sample times",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "frame t=0 ms: 960x540 and pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "frame t=6000 ms: 960x540 and pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "frame t=15000 ms: 960x540 and pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "frame t=29000 ms: 960x540 and pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "interaction: play advances t in real time, pause freezes",
+   "ok": true,
+   "detail": "{'t_after_0.6s': 616.6179999999999, 'paused': [633.2179999999998, 633.2179999999998], 'ok': True}"
+  },
+  {
+   "name": "interaction: scrub to 12000 -> t=12000, timecode 12.000s",
+   "ok": true,
+   "detail": "{'t': 12000, 'tc': '12.000s'}"
+  },
+  {
+   "name": "interaction: layer chip '雨丝' toggles flag, aria-pressed and frame hash",
+   "ok": true,
+   "detail": "{'rain': False, 'pressed': 'false', 'h0': 'a88a7d7b', 'h1': '54e3d08e'}"
+  },
+  {
+   "name": "interaction: mute button toggles muted + aria-pressed",
+   "ok": true,
+   "detail": "{'muted': True, 'pressed': 'true'}"
+  },
+  {
+   "name": "interaction: Space toggles playing",
+   "ok": true,
+   "detail": "{'after': True, 'after2': False}"
+  },
+  {
+   "name": "interaction: WebAudio supported in this browser and export entry present",
+   "ok": true,
+   "detail": "(True, True)"
+  },
+  {
+   "name": "viewport 1440x900: no horizontal overflow",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "viewport 1440x900: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((1440, 900), 41.58)"
+  },
+  {
+   "name": "viewport 768x1024: no horizontal overflow",
+   "ok": true,
+   "detail": "(768, 768)"
+  },
+  {
+   "name": "viewport 768x1024: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((768, 1024), 41.23)"
+  },
+  {
+   "name": "viewport 390x844: no horizontal overflow",
+   "ok": true,
+   "detail": "(390, 390)"
+  },
+  {
+   "name": "viewport 390x844: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((390, 844), 41.7)"
+  }
+ ],
+ "summary": {
+  "total": 35,
+  "passed": 35,
+  "failed": 0,
+  "all_passed": true
+ },
+ "environment": {
+  "python": "3.13.14",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+ }
+}
